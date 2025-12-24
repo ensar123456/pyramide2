@@ -1,0 +1,75 @@
+body {
+    font-family: "Ich in der Schatzpyramide", serif;
+    margin: 20px;
+    background-color: #111;
+    color: #ddd;
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 50px;
+    padding: 10px 0;
+}
+
+h2 {
+    color: #ccc;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+h3 {
+    color: #ccc;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.image-container {
+    text-align: center;
+    margin-bottom: 20px;
+	
+}
+
+.small-image {
+    max-width: 300px;
+    border: 1px solid #ddd;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #fff;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+h6 {
+    color: #FF0000;
+    text-align: center;
+    font-size: 50px;
+    padding: 10px 0;
+}
